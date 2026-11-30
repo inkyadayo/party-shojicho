@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>パーティ所持帳</title>
+<title>所持帳</title>
 <meta name="robots" content="noindex,nofollow">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="パーティ所持帳">
+<meta name="apple-mobile-web-app-title" content="所持帳">
 <meta name="theme-color" content="#ededed" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1c1c1e" media="(prefers-color-scheme: dark)">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -19,7 +19,7 @@
 <body>
 <div class="wrap">
   <header>
-    <h1>パーティ所持帳</h1>
+    <h1>所持帳</h1>
     <p class="summary" id="summary" aria-live="polite">読み込み中です</p>
     <button class="btn owned-open" id="owned-open" type="button" disabled>持っている一覧</button>
   </header>
@@ -32,16 +32,16 @@
     <div class="band" id="tab-band"></div>
     <div class="band" id="sub-band" hidden></div>
   </nav>
-  <p class="scope-note" id="scope-note" role="status" hidden>全種類から検索しています</p>
+  <p class="scope-note" id="scope-note" role="status" hidden>検索中</p>
 
   <p class="notice warn" id="status" role="status" hidden></p>
   <div class="notice" id="hint" hidden>
-    <p class="bk-p hint-text">Safariの共有ボタンから『ホーム画面に追加』を選ぶと、アプリのように使えて個数も消えにくくなります</p>
+    <p class="bk-p hint-text">『ホーム画面に追加』すると、アプリのように使えて個数も消えにくくなります</p>
     <button class="btn" id="hint-close" type="button">閉じる</button>
   </div>
 
   <main class="list" id="list"></main>
-  <div class="empty" id="no-match" hidden><strong id="no-match-t">条件に合う商品がありません</strong><span id="no-match-s">検索の言葉を変えてください</span></div>
+  <div class="empty" id="no-match" hidden><strong id="no-match-t">条件に合う商品がありません</strong></div>
 
   <section id="owned-view" aria-label="持っている一覧" hidden></section>
 

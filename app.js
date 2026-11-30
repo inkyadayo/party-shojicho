@@ -331,7 +331,6 @@
     updateNavState();
     noMatchEl.hidden = !(s && groups.length && visibleGroups === 0);
     $("no-match-t").textContent = hm ? "持っている物はまだありません" : noneMode() ? "持っていない物はありません" : "条件に合う商品がありません";
-    $("no-match-s").textContent = lm ? "" : "検索の言葉を変えてください";
   }
 
   function renderSummary() {
@@ -348,7 +347,7 @@
       var b3 = el("b"); b3.textContent = sum; summaryEl.appendChild(b3);
       summaryEl.appendChild(document.createTextNode("個"));
     }
-    var msg = storeOk ? "" : "この表示では個数を保存できません。Safariの通常のタブで開いてください";
+    var msg = storeOk ? "" : "この表示では個数を保存できません。通常のタブで開いてください";
     statusEl.hidden = !msg; statusEl.textContent = msg;
     ovOpenBtn.disabled = catalogState !== "ok";
   }

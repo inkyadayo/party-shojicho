@@ -1,6 +1,6 @@
 {
-  "name": "パーティ所持帳",
-  "short_name": "パーティ所持帳",
+  "name": "所持帳",
+  "short_name": "所持帳",
   "display": "standalone",
   "start_url": "./",
   "background_color": "#ededed",
