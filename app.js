@@ -347,7 +347,7 @@
       var b3 = el("b"); b3.textContent = sum; summaryEl.appendChild(b3);
       summaryEl.appendChild(document.createTextNode("個"));
     }
-    var msg = storeOk ? "" : "この表示では個数を保存できません。通常のタブで開いてください";
+    var msg = storeOk ? "" : "このブラウザでは個数を保存できません。ページを閉じると、入れた個数は消えます。ブラウザの設定で、Cookieをブロックしていないか確認してください。";
     statusEl.hidden = !msg; statusEl.textContent = msg;
     ovOpenBtn.disabled = catalogState !== "ok";
   }
